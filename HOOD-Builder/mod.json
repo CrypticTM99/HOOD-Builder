@@ -1,0 +1,25 @@
+{
+	"author": "CrypticTM",
+	"description": "In-world prop and model placer for HOOD. Search the scene or drop GLB/OBJ, nudge and rotate, save maps to user://build_maps. Opens from the phone as BUILDER or with F9.",
+	"enabled": true,
+	"entry": "main.gd",
+	"id": "cryptictm.builder",
+	"mod_guard": {
+		"filesystem": "user",
+		"network": false,
+		"process": false,
+		"reason": "Writes map and model files only under user://build_maps"
+	},
+	"name": "HOOD-Builder",
+	"permissions": [
+		"filesystem.user",
+		"filesystem.read",
+		"filesystem.write"
+	],
+	"tags": [
+		"Items",
+		"World"
+	],
+	"version": "0.0.8",
+	"workshop_id": 3854602109
+}
