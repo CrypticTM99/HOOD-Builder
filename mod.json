@@ -1,0 +1,19 @@
+{
+  "id": "cryptictm.staging",
+  "name": "Staging",
+  "version": "0.0.4-dev",
+  "author": "CrypticTM",
+  "description": "Build kit for HOOD custom map creation. Supports GLB/OBJ.",
+  "entry": "main.gd",
+  "enabled": true,
+  "tags": [
+    "builder",
+    "tool",
+    "dev"
+  ],
+  "permissions": [
+    "filesystem.user",
+    "filesystem.read",
+    "filesystem.write"
+  ]
+}
