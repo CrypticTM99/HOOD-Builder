@@ -1,16 +1,24 @@
-CrypticTM build kit for HOOD.
-v0.0.4-dev (I'll move from dev to main soon as I have the ghost placement working correctly)
+# Builder
 
-Install
-HOOD/mods/ via mod loader.
+In-world prop and model placer for HOOD.
 
-Open
-F9 · phone(Q) -> BUILDER app
+**v0.0.8**
 
-Notes
-Search filters: 3D / ALL
-Click in the world to place (RMB cancels)
-Models: user://build_maps/models/
-Maps: user://build_maps/
-Collision debug toggle on the Build tab
-F6 noclip
+## Install
+
+Steam Workshop, or drop the folder into `HOOD/mods/`.
+
+## Open
+
+- Phone (Q) -> **BUILDER/APPS** app
+- or **F9**
+
+## Use
+
+- Filter **3D** / **ALL**, search scene nodes, or load a GLB/OBJ from `user://build_maps/models/`
+- Ghost follows aim - **LMB** place, **RMB** cancel, **R** rotate
+- Maps save under `user://build_maps/`
+- Collision debug on the Build tab
+- **F6** noclip (if it fights the ground, use the game debug menu for now)
+
+Standalone from the Cipher toolkit.
